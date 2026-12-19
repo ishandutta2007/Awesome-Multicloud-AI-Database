@@ -43,7 +43,7 @@ The **Multicloud AI Database** market is estimated at **$15–20B ARR (2026)** s
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [![TiDB Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers) | [TiDB](https://github.com/pingcap/tidb) | Open-source distributed NewSQL and HTAP database with native `VECTOR` data types, HNSW indexing, and Kubernetes operator support across clouds. |
 | [![Milvus Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers) | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native distributed vector database built for billion-scale similarity search with disaggregated compute/storage over S3, GCS, and Azure Blob. |
@@ -63,11 +63,11 @@ The **Multicloud AI Database** market is estimated at **$15–20B ARR (2026)** s
 | [![FerretDB Stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers) | [FerretDB](https://github.com/FerretDB/FerretDB) | Open-source MongoDB-compatible document database proxy backed by PostgreSQL and `pgvector` for portable multicloud deployments. |
 | [![KubeBlocks Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers) | [KubeBlocks](https://github.com/apecloud/kubeblocks) | Open-source Kubernetes database control plane automating Day-2 operations for PostgreSQL, MySQL, Redis, Qdrant, and ClickHouse across AWS, GCP, and Azure. |
 
-> **Table sorted by GitHub stars (descending).** Star badges link directly to each project's stargazers page.
+> **Table sorted by GitHub_Stars (descending).** Stars_Badges link directly to each project's stargazers page.
 
 ### 💎 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [![OpenSearch Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers) | [OpenSearch](https://github.com/opensearch-project/OpenSearch) | Apache 2.0 distributed search, k-NN vector indexing, and AI observability pipelines across clouds. |
 | [![Vespa Stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers) | [Vespa](https://github.com/vespa-engine/vespa) | Real-time big data serving, tensor evaluation, and large-scale hybrid vector/lexical ranking. |
