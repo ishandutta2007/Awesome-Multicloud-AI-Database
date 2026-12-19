@@ -100,7 +100,20 @@ The **Multicloud AI Database** market is estimated at **$15–20B ARR (2026)** s
 
 ## 📈 Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multicloud-AI-Database&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multicloud-AI-Database&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multicloud-AI-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multicloud-AI-Database&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing
+- 📢 **Sharing** with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this project alive and updated! Thank you! 🙏
 
 ---
 
